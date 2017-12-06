@@ -1,1 +1,1 @@
-Welcome to the My-JavaQuiz-Project wiki!
+Here you can find all the information you will need to try out my JavaQuiz program!
