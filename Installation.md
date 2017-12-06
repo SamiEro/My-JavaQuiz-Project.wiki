@@ -1,0 +1,1 @@
+This Java program is easy to install and use. Just download the files to your PC and extract them to your programs designated folder (for example workspace folder in Eclipse) and run it using the program.
